@@ -8,10 +8,19 @@ window.addEventListener('hashchange', () => {
   }
 });
 
+// The menu is opened by the #menu link, Escape closes it.
+window.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && window.location.hash === '#menu') {
+    window.location.hash = '#home';
+  }
+});
+
 const form = document.querySelector('form');
 
 form.addEventListener('submit', (event) => {
   event.preventDefault();
 
   form.reset();
+  form.querySelector('[role="status"]').textContent =
+    'Thank you! This is a demo page, so the message was not sent.';
 });

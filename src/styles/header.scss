@@ -32,18 +32,18 @@
 }
   
 .header {
-  background-image: url(../images/header.png);
+  background-image: url(../images/header.webp);
   background-size: cover;
   background-position: center;
 
   @include onIPad {
-    background-image: url(../images/header_middle.png);
+    background-image: url(../images/header_middle.webp);
     background-size: cover;
     background-position: center;
   }
   
   @include onDesktop {
-    background-image: url(../images/header_big.png);
+    background-image: url(../images/header_big.webp);
     background-size: cover;
     background-position: top;
   }

@@ -5,16 +5,22 @@
   left: 0;
   right: 0;
 
+  z-index: 1;
+
+  // Hidden also from the keyboard and screen readers while it is closed.
+  visibility: hidden;
   transform: translateX(+100%);
-  transition: transform 0.3s;
+  transition: transform 0.3s, visibility 0.3s;
 
   &:target {
+    visibility: visible;
     transform: translateX(0);
   }
 
   &__content {
     box-sizing: border-box;
     height: 100vh;
+    overflow-y: auto;
     padding: 40px 0;
 
   }

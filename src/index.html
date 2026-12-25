@@ -3,39 +3,36 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bose</title>
+    <title>Bose landing page concept</title>
+    <meta
+      name="description"
+      content="Responsive landing page for Bose speakers and headphones. Practice project, not connected with the Bose brand."
+    >
     <link
       rel="icon"
       type="image/x-icon"
       href="./images/favicon.svg"
     >
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link 
-    rel="preconnect" 
-    href="https://fonts.gstatic.com" 
-    crossorigin="anonymous"
-    >
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styles/main.scss">
     <script src="scripts/main.js" defer></script>
   </head>
   <body class="page__body">
-    <header class="header">
+    <header class="header" id="home">
       <div class="container">
         <div class="header__content">
           <div class="header__nav">
             <a href="#home" class="logo">
               <img
                 src="images/logo.svg" 
-                alt="logo" 
+                alt="Bose, to the top" 
                 class="logo"
               >
             </a>
 
-            <a href="tel:+1 234 555-55-55" class="icon header__phone">
+            <a href="tel:+12345555555" class="icon header__phone" aria-label="Call +1 234 555-55-55">
             </a>
 
-            <a href="#menu" class="icon header__menu-opener">
+            <a href="#menu" class="icon header__menu-opener" aria-label="Open menu">
             </a>
           </div>
 
@@ -48,19 +45,19 @@
       </div>
     </header>
     
-    <nav class="menu" id="menu">
+    <nav class="menu" id="menu" aria-label="Main menu">
       <div class="container">
         <div class="menu__content">
           <div class="menu__top">
             <a href="#home" class="logo">
               <img 
                 src="images/logo.svg" 
-                alt="logo" 
+                alt="Bose, to the top" 
                 class="logo"
               >
             </a>
 
-            <a href="#home" class="icon menu__close"></a>
+            <a href="#home" class="icon menu__close" aria-label="Close menu"></a>
           </div>
 
           <ul class="menu__list">
@@ -91,11 +88,11 @@
             </li>
           </ul>
 
-          <a href="tel:+1 234 555-55-55" class="menu__phone menu__phone--number">
+          <a href="tel:+12345555555" class="menu__phone menu__phone--number">
             +1 234 555-55-55
           </a>
 
-          <a href="tel:+1 234 555-55-55" class="menu__phone menu__phone--text">
+          <a href="tel:+12345555555" class="menu__phone menu__phone--text">
             call to order
           </a>
         </div>
@@ -113,7 +110,8 @@
               <div class="product">
                 <div class="product__photo-container">
                   <img
-                    src="images/BPSS.png"
+                    src="images/BPSS.webp"
+                    loading="lazy"
                     alt="Bose portable Smart speaker"
                     class="product__photo"
                   >
@@ -127,7 +125,8 @@
               <div class="product">
                 <div class="product__photo-container">
                   <img
-                    src="images/SLFBS.png"
+                    src="images/SLFBS.webp"
+                    loading="lazy"
                     alt="SoundLink Flex Bluetooth speaker"
                     class="product__photo"
                   >
@@ -141,7 +140,8 @@
               <div class="product">
                 <div class="product__photo-container">
                   <img
-                    src="images/SLCBSII.png"
+                    src="images/SLCBSII.webp"
+                    loading="lazy"
                     alt="SoundLink Color Bluetooth speaker II"
                     class="product__photo"
                   >
@@ -168,8 +168,9 @@
                 <div class="grid__item grid__item-IPad--1-4 grid__item-desktop--1-8">
                   <div class="place__photo-container">
                     <img
-                      src="images/photos/1.png"
-                      alt="photo 1"
+                      src="images/photos/1.webp"
+                      loading="lazy"
+                      alt=""
                       class="place__photo"
                     >
                   </div>
@@ -177,8 +178,9 @@
                 <div class="grid__item grid__item-IPad--5-6 grid__item-desktop--9-12">
                   <div class="place__photo-container">
                     <img
-                      src="images/photos/2.png"
-                      alt="photo 2"
+                      src="images/photos/2.webp"
+                      loading="lazy"
+                      alt=""
                       class="place__photo"
                     >
                   </div>
@@ -186,7 +188,7 @@
               </div>
             </div>
             <div class="place__text">
-              Headphones & earbuds
+              Headphones &amp; earbuds
             </div>
           </div>
           <div class="gallery__place place">
@@ -195,8 +197,9 @@
                 <div class="grid__item grid__item-IPad--1-4 grid__item-desktop--1-8">
                   <div class="place__photo-container">
                     <img
-                      src="images/photos/3.png"
-                      alt="photo 3"
+                      src="images/photos/3.webp"
+                      loading="lazy"
+                      alt=""
                       class="place__photo"
                     >
                   </div>
@@ -204,8 +207,9 @@
                 <div class="grid__item grid__item-IPad--5-6 grid__item-desktop--9-12">
                   <div class="place__photo-container">
                     <img
-                      src="images/photos/4.png"
-                      alt="photo 4"
+                      src="images/photos/4.webp"
+                      loading="lazy"
+                      alt=""
                       class="place__photo"
                     >
                   </div>
@@ -222,8 +226,9 @@
                 <div class="grid__item grid__item-IPad--1-2 grid__item-desktop--1-4">
                   <div class="place__photo-container">
                     <img
-                      src="images/photos/5.png"
-                      alt="photo 5"
+                      src="images/photos/5.webp"
+                      loading="lazy"
+                      alt=""
                       class="place__photo"
                     >
                   </div>
@@ -231,8 +236,9 @@
                 <div class="grid__item grid__item-IPad--3-6 grid__item-desktop--5-12">
                   <div class="place__photo-container">
                     <img
-                      src="images/photos/6.png"
-                      alt="photo 6"
+                      src="images/photos/6.webp"
+                      loading="lazy"
+                      alt=""
                       class="place__photo"
                     >
                   </div>
@@ -303,6 +309,8 @@
                     name="name"
                     type="text"
                     placeholder="Name"
+                    aria-label="Name"
+                    autocomplete="name"
                     class="about-us__field form"
                     required
                   >
@@ -312,6 +320,8 @@
                     name="email"
                     type="email"
                     placeholder="Email"
+                    aria-label="Email"
+                    autocomplete="email"
                     class="about-us__field form"
                     required
                   >
@@ -319,6 +329,7 @@
                 <textarea
                   name="message"
                   placeholder="Message"
+                  aria-label="Message"
                   class="
                     about-us__field
                     about-us__field--last
@@ -326,6 +337,8 @@
                     form--textarea"
                     required
                 ></textarea>
+
+                <p class="about-us__status" role="status"></p>
 
                 <button class="button button__last">
                   Send
@@ -339,10 +352,10 @@
                 </div>
 
                 <a
-                  href="tel:+1 234 5555-55-55"
+                  href="tel:+12345555555"
                   class="about-us__info--link"
                 >
-                  +1 234 5555-55-55
+                  +1 234 555-55-55
                 </a>
               </div>
               <div class="about-us__info">
@@ -366,6 +379,7 @@
                   href="https://goo.gl/maps/FTp9suxbdpZkA12D7"
                   class="about-us__info--link"
                   target="_blank"
+                  rel="noopener"
                 >
                   400 first ave.
                   <br>
